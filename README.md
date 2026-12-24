@@ -32,45 +32,38 @@ EduArchive is a comprehensive online platform that hosts previous years' exam pa
 ### Installation
 
 1. Clone the repository:
-   \`\`\`bash
-   git clone https://github.com/yourusername/eduarchive.git
-   cd eduarchive
-   \`\`\`
+   ```bash
+   git clone https://github.com/AnuragKannojiya/Central-Repository-for-Past-Examination-Question-Papers---React-Project.git
+   cd Central-Repository-for-Past-Examination-Question-Papers---React-Project
+   ```
 
 2. Install dependencies:
-   \`\`\`bash
+   ```bash
    npm install
    # or
    yarn install
-   \`\`\`
+   ```
 
 3. Create a `.env.local` file in the root directory with the following variables:
-   \`\`\`
+   ```
    MONGODB_URI=your_mongodb_connection_string
    JWT_SECRET=your_jwt_secret
    RAZORPAY_KEY_ID=your_razorpay_key_id
    RAZORPAY_KEY_SECRET=your_razorpay_key_secret
    NEXT_PUBLIC_APP_URL=http://localhost:3000
-   \`\`\`
+   ```
 
 4. Start the development server:
-   \`\`\`bash
+   ```bash
    npm run dev
    # or
    yarn dev
-   \`\`\`
+   ```
 
 5. Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
 ### Demo Credentials
-
-- **Admin User**:
-  - Email: admin@example.com
-  - Password: password
-
-- **Regular User**:
-  - Email: user@example.com
-  - Password: password
+Demo access available on request
 
 ## Admin Portal
 

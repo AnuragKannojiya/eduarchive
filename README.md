@@ -33,8 +33,8 @@ EduArchive is a comprehensive online platform that hosts previous years' exam pa
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/AnuragKannojiya/Central-Repository-for-Past-Examination-Question-Papers---React-Project.git
-   cd Central-Repository-for-Past-Examination-Question-Papers---React-Project
+   git clone https://github.com/AnuragKannojiya/eduarchive.git
+   cd eduarchive
    ```
 
 2. Install dependencies:
